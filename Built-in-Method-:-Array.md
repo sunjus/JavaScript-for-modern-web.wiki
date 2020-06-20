@@ -1,0 +1,11 @@
+* push()
+* pop()
+* unshift()
+* shift()
+* map
+* forEach
+* reduce
+* filter
+* find
+* every
+* some
