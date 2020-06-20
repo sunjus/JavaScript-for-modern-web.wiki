@@ -1,3 +1,5 @@
+[Built-in Objects](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects)
+
 * eval()
 * uneval() 
 * isFinite()
